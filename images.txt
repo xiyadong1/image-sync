@@ -39,4 +39,4 @@
 #aquasec/trivy:latest
 #zricethezav/gitleaks:latest
 #python:3.12-slim
-aquasec/trivy-db:2
+getarcaneapp/trivy-db:2
