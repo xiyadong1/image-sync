@@ -39,4 +39,4 @@
 #aquasec/trivy:latest
 #zricethezav/gitleaks:latest
 #python:3.12-slim
-getarcaneapp/trivy-db:2
+docker.m.daocloud.io/aquasec/trivy-db:2
